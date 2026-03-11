@@ -1,0 +1,36 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: rgb(254, 246, 235);
+}
+
+h1{
+    margin-top: 80px;
+    color: rgb(169, 48, 8);
+
+}
+
+input{
+    padding: 5px;
+    margin: 10px;
+    border: 1px solid rgb(209, 22, 22);
+    border-radius: 5px;
+}
+
+button{
+    padding: 5px;
+    border: 1px solid rgb(190, 111, 82);
+    border-radius: 5px;
+    background-color: rgb(184, 64, 8);
+    color: rgb(254, 249, 242);
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(197, 102, 68);
+}
+
+p{
+    margin: 10px;
+    color: rgb(181, 55, 17);
+}

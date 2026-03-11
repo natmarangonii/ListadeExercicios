@@ -1,0 +1,42 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(250, 240, 230);
+    text-align: center;
+}
+
+header{
+    background-color: rgb(102, 8, 8);
+    color: rgb(252, 244, 233);
+    height:120px;
+    padding: 10px;;
+    margin-top: 130px;
+}
+
+h2{
+    padding: 25px;
+}
+
+button{
+    padding: 5px;
+    border: 1px solid rgb(177, 128, 128);
+    border-radius: 8px;
+    background-color: rgb(125, 9, 9);
+    color: rgb(254, 249, 242);
+    cursor: pointer;
+    text-decoration: none;
+    margin-top: 50px;
+    margin-right: 20px;
+    width: 180px;
+    height: 90px;
+
+}
+
+button:hover{
+    background-color: rgb(128, 65, 65);
+}
+
+a{
+    text-decoration: none;
+    color: rgb(248, 242, 234);
+    font-size: 15px;
+}
